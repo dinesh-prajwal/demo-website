@@ -1,8 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rimaltics - IT Consultancy & Digital Marketing Website
 
-## Getting Started
+A modern, high-conversion website for Rimaltics - a full-service IT consultancy & digital marketing agency. Built with Next.js 16, React 19, TypeScript, Tailwind CSS, and Framer Motion for smooth 3D animations.
 
-First, run the development server:
+## 🚀 Features
+
+- **Modern UI/UX**: Clean, professional design with smooth animations
+- **3D Animations**: Framer Motion powered animations and transitions
+- **SEO Optimized**: Semantic HTML, proper meta tags, and Schema.org markup
+- **Fully Responsive**: Mobile-first design that works on all devices
+- **Performance Focused**: Optimized for Core Web Vitals
+- **Accessibility**: WCAG compliant with proper focus states and ARIA labels
+- **Dark Mode**: Built-in dark mode support
+
+## 📋 Prerequisites
+
+- Node.js 18+ 
+- npm, yarn, pnpm, or bun
+
+## 🛠️ Installation
+
+1. **Install dependencies:**
+
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+```
+
+2. **Install required packages** (if not already installed):
+
+```bash
+npm install framer-motion react-icons
+```
+
+## 🏃 Running the Development Server
 
 ```bash
 npm run dev
@@ -10,27 +43,110 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+rimaltics/
+├── app/
+│   ├── components/
+│   │   ├── layout/
+│   │   │   ├── Header.tsx      # Navigation header
+│   │   │   └── Footer.tsx       # Footer component
+│   │   ├── sections/
+│   │   │   ├── Hero.tsx         # Hero section with 3D animations
+│   │   │   ├── Services.tsx     # Services showcase
+│   │   │   ├── WhyChoose.tsx    # Why choose Rimaltics
+│   │   │   ├── Industries.tsx   # Industries we serve
+│   │   │   ├── AIFocus.tsx      # AI & Future-ready section
+│   │   │   ├── Process.tsx      # How we work process
+│   │   │   ├── Testimonials.tsx # Client testimonials
+│   │   │   ├── CTA.tsx          # Call-to-action section
+│   │   │   └── Contact.tsx      # Contact form
+│   │   ├── ui/
+│   │   │   ├── Button.tsx       # Reusable button component
+│   │   │   └── Card.tsx         # Reusable card component
+│   │   └── SEO/
+│   │       └── SchemaMarkup.tsx # Schema.org structured data
+│   ├── globals.css              # Global styles
+│   ├── layout.tsx               # Root layout with SEO metadata
+│   └── page.tsx                 # Main homepage
+├── public/                      # Static assets
+└── package.json
+```
 
-## Learn More
+## 🎨 Key Sections
 
-To learn more about Next.js, take a look at the following resources:
+1. **Hero Section**: Eye-catching hero with animated background and 3D floating icons
+2. **Services**: 6 service cards with hover effects and animations
+3. **Why Choose Rimaltics**: 7 key differentiators with icons
+4. **Industries**: Grid layout showcasing industries we serve
+5. **AI Focus**: Highlighting AI capabilities with animated background
+6. **Process**: Step-by-step workflow visualization
+7. **Testimonials**: Client testimonials with success metrics
+8. **CTA**: Conversion-focused call-to-action section
+9. **Contact**: Contact form with validation
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔧 Customization
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Colors
 
-## Deploy on Vercel
+The color scheme uses Tailwind CSS classes. Main colors:
+- Primary: Blue (`blue-600`, `blue-500`)
+- Secondary: Purple (`purple-600`, `purple-500`)
+- Accent: Gradient from blue to purple
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Animations
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Animations are powered by Framer Motion. Key animation types:
+- `whileHover`: Hover effects
+- `whileInView`: Scroll-triggered animations
+- `animate`: Continuous animations
+- 3D transforms using `transformStyle: 'preserve-3d'`
+
+### SEO
+
+- Meta tags in `layout.tsx`
+- Schema.org structured data in `SchemaMarkup.tsx`
+- Semantic HTML throughout
+- Proper heading hierarchy (H1, H2, H3)
+
+## 📦 Build for Production
+
+```bash
+npm run build
+npm start
+```
+
+## 🌐 Deployment
+
+The easiest way to deploy is using [Vercel](https://vercel.com):
+
+1. Push your code to GitHub
+2. Import your repository on Vercel
+3. Deploy!
+
+## 📝 Notes
+
+- All components are client-side rendered (`'use client'`) for animations
+- Form submission in Contact section needs backend integration
+- Social media links in Footer need to be updated with actual URLs
+- Contact information (email, phone) should be updated with real details
+
+## 🎯 Performance Optimization
+
+- Images should be optimized using Next.js Image component
+- Consider lazy loading for below-the-fold content
+- Monitor Core Web Vitals
+- Use Next.js built-in optimizations
+
+## 📄 License
+
+This project is private and proprietary to Rimaltics.
+
+---
+
+Built with ❤️ by Rimaltics
